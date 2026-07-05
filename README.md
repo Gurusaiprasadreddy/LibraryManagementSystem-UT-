@@ -146,7 +146,7 @@ You can compile and run this project using multiple methods.
 ### Method 1: Using the `run.bat` Script (Windows - Recommended)
 Simply double-click the `run.bat` file in the root directory, or execute it from the terminal:
 ```cmd
-run.bat
+run.bat or ./run.bat
 ```
 This script will automatically compile all source code into a `bin/` directory and execute `Main.java` immediately.
 
